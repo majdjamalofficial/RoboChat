@@ -1,0 +1,26 @@
+{
+  "text": [
+    ".entry-content",
+    "article",
+    "main",
+    "body"
+  ],
+  "pictures": "none",
+  "logos": {},
+  "remove_parts": [
+    ".elementor-widget-wp-widget-maxmegamenu",
+    ".mega-menu-wrap",
+    ".elementor-widget-eael-post-grid",
+    ".elementor-widget-wp-widget-rss"
+  ],
+  "remove_lines": [
+    "#### Information",
+    "#### Sök bostad",
+    "## Lägg till din rubriktext här",
+    "xxxxxxxx",
+    "bullar - copy",
+    "Läs mer"
+  ],
+  "remove_lines_starting_with": [],
+  "remove_menus_with_links_to": []
+}
